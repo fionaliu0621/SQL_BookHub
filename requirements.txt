@@ -1,0 +1,5 @@
+flask
+psycopg[binary]
+python-dotenv
+pillow
+gunicorn
